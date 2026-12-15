@@ -1,5 +1,9 @@
 import type { GuideDefinition } from './productGuide.types'
 import { SHOW_RADAR_REPORT } from '@/utils/reportPresentation'
+import {
+    workspaceFoundationGuideId,
+    workspaceFoundationNavigationSteps,
+} from '@/features/onboarding/workspaceFoundation.extension'
 
 const templateSteps: GuideDefinition['steps'] = [
     {
@@ -25,7 +29,7 @@ const templateSteps: GuideDefinition['steps'] = [
 /** 随当前前端发布的生产引导；语义变化通过 guide ID 版本显式升级。 */
 const allProductGuideDefinitions: GuideDefinition[] = [
     {
-        id: 'onboarding.workspace-foundation.v4',
+        id: workspaceFoundationGuideId,
         steps: [
             {
                 id: 'welcome',
@@ -35,6 +39,7 @@ const allProductGuideDefinitions: GuideDefinition[] = [
                 placement: 'center',
                 interaction: 'highlight_only',
             },
+            ...workspaceFoundationNavigationSteps,
             {
                 id: 'content-kind',
                 routeName: 'workspace',

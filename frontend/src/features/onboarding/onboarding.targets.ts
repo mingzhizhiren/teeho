@@ -1,9 +1,13 @@
 import { findGuideAnchor } from '../product-guide/productGuide.anchor'
 import { SHOW_RADAR_REPORT } from '@/utils/reportPresentation'
 import type { OnboardingChapterId } from './onboarding.types'
+import { workspaceFoundationNavigationSteps } from '@/features/onboarding/workspaceFoundation.extension'
 
 export const onboardingChapterAnchorIds = Object.freeze({
     workspace_foundation: [
+        ...workspaceFoundationNavigationSteps.flatMap((step) =>
+            step.anchorId ? [step.anchorId] : [],
+        ),
         'onboarding.expert-mode.options',
         'onboarding.expert-mode.media',
         'onboarding.expert-mode.core-fields',

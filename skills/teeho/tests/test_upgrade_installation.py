@@ -29,7 +29,7 @@ class UpgradeInstallationTests(unittest.TestCase):
     def test_new_upgrade_uses_bundled_urls_and_keeps_download_only_for_compatibility(
         self,
     ) -> None:
-        self.assertEqual(skill_version(), "2.7.0")
+        self.assertEqual(skill_version(), "2.7.1")
         error = SkillUpgradeRequired(
             400,
             "http://localhost:9634/api",

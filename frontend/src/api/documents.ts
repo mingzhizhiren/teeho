@@ -11,6 +11,7 @@ export type PublicDocumentSlug =
     | 'refund-policy'
     | 'insight-engine'
     | 'overview'
+    | 'inspiration-index'
     | 'xiaohongshu-topic-evaluation'
 
 /** 允许由公开文档 frontmatter 提供的展示元数据。 */

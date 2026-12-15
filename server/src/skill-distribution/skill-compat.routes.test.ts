@@ -99,7 +99,7 @@ describe('released Skill API compatibility', () => {
             data: {
                 reason: 'skill_upgrade_required',
                 minimumVersion: '2.7.0',
-                latestVersion: '2.7.0',
+                latestVersion: '2.7.1',
                 downloadPath: '/skill/download',
                 officialInstallUrl: 'https://teeho.chat/skill-install.md',
                 githubInstallUrl:

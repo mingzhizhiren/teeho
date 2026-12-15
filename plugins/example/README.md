@@ -2,6 +2,8 @@
 
 本示例是教学实现，包含 JSON 数据源、完整六维算法和“示例收藏增长”展示项，不代表官方评分效果。Agent 必须配置；完整应用使用 Supabase 云项目，不需要 Docker。
 
+从 [config.ts](config.ts) 查看宿主加载的完整配置。[source.ts](source.ts) 读取示例数据，[metrics.ts](metrics.ts) 定义指标，[algorithms.ts](algorithms.ts) 将指标映射到六维评分。自定义部署的完整步骤见[插件定制实操](../../docs/deployment/customization.md)。
+
 ## 开发运行
 
 1. 在题火仓库根目录执行 `bun install`。

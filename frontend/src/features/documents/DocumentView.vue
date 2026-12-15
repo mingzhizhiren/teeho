@@ -27,6 +27,7 @@ const props = defineProps<{
     category: PublicDocumentCategory
     slug: PublicDocumentSlug
     defaultTitleKey: string
+    reuseInitialBody?: boolean
 }>()
 
 const prerenderData = inject(prerenderDataKey, {})
@@ -258,6 +259,7 @@ onBeforeUnmount(() => {
                                     t('documents.updatedAt', { date: formattedUpdatedAt })
                                 }}</span>
                             </div>
+                            <slot name="header-actions" />
                         </div>
                         <ArtScene
                             :key="category"
@@ -346,7 +348,7 @@ onBeforeUnmount(() => {
                             <section class="ui-reading-surface art-panel rounded-3xl p-6 sm:p-10">
                                 <SafeMarkdownContent
                                     :markdown="bodyMarkdown"
-                                    :initial-result="initialDocument?.body"
+                                    :initial-result="reuseInitialBody === false ? undefined : initialDocument?.body"
                                     @rendered="handleContentRendered"
                                 />
                             </section>

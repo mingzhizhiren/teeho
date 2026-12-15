@@ -257,6 +257,8 @@ flowchart LR
 - 使用自己的数据与评分规则：[插件定制实操](docs/deployment/customization.md)。
 - 已有实例更新、素材清理与回滚：[运维与恢复](docs/deployment/operations.md)。
 
+开发入口见[社区前端](frontend/README.md)、[共享内容指标](packages/content-metrics/README.md)和 [JSON 插件示例](plugins/example/README.md)。
+
 
 如果我做的工具可以帮助到你，那将是我的荣幸👍
 

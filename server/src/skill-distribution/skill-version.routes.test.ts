@@ -74,7 +74,7 @@ describe('Skill upgrade protocol before authorization', () => {
             message: 'ok',
             data: {
                 minimumVersion: '2.7.0',
-                latestVersion: '2.7.0',
+                latestVersion: '2.7.1',
                 downloadPath: '/skill/download',
                 officialInstallUrl: 'https://teeho.chat/skill-install.md',
                 githubInstallUrl:

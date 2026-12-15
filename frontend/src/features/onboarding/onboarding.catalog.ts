@@ -1,4 +1,5 @@
 import type { OnboardingChapterId, OnboardingEvent } from './onboarding.types'
+import { workspaceFoundationGuideId } from '@/features/onboarding/workspaceFoundation.extension'
 
 export const onboardingReplayChapterIds = Object.freeze([
     'workspace_foundation',
@@ -15,7 +16,7 @@ interface OnboardingChapterDefinition {
 export const onboardingChapterCatalog = Object.freeze({
     workspace_foundation: {
         chapterId: 'workspace_foundation',
-        guideId: 'onboarding.workspace-foundation.v4',
+        guideId: workspaceFoundationGuideId,
         priority: 10,
     },
     agent_reply: {
